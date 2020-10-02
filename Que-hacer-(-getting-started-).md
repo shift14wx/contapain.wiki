@@ -15,6 +15,25 @@ Correr:
 Ahora hay que actualizar el archivo .env para desarrollo local con sus configuraciones de desarrollo local:
 _( si quieren, puedo hacer una wiki para que vean como instalar lando para este tipo de cosas )_
 
+Ahora deben de copiar el archivo .env.example y darle el nombre de .env
+
+Estamos trabajando con postgres asi que tienen que editar las variables segun tengan su entorno de desarrollo local por ejemplo el mio luce algo asi:
+
+`DB_CONNECTION=pgsql`  
+
+`DB_HOST=database`  
+
+`DB_PORT=5432`  
+
+`DB_DATABASE=contapain`  
+
+`DB_USERNAME=postgres`  
+
+`DB_PASSWORD=null`  
+
+
+Ahora deben de crear la base de datos con el nombre de `contapain` o el nombre que le dieron en la variable local `DB_DATABASE`
+
 Una vez terminado el setup, ahora se pueden hacer las migraciones:
 
 `php artisan migrate:fresh`
